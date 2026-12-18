@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Churn AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <main class="page">
+        <section class="hero">
+            <p class="eyebrow">ML-сервис для бизнеса</p>
+            <h1>Customer Churn AI</h1>
+            <p>Оцените вероятность ухода клиента и получите рекомендации для удержания.</p>
+        </section>
+
+        <section class="card">
+            {% if error %}
+            <div class="alert">{{ error }}</div>
+            {% endif %}
+
+            <form action="/predict" method="post">
+                <div class="grid">
+                    <label>Срок использования, мес.
+                        <input name="tenure_months" type="number" min="1" max="72" required>
+                    </label>
+                    <label>Ежемесячная стоимость
+                        <input name="monthly_charges" type="number" min="10" max="200" step="0.01" required>
+                    </label>
+                    <label>Обращения в поддержку
+                        <input name="support_calls" type="number" min="0" max="20" required>
+                    </label>
+                    <label>Задержки оплаты
+                        <input name="payment_delays" type="number" min="0" max="12" required>
+                    </label>
+                    <label>Количество жалоб
+                        <input name="complaints" type="number" min="0" max="10" required>
+                    </label>
+                    <label>Активных дней за 30
+                        <input name="active_days_last_30" type="number" min="0" max="30" required>
+                    </label>
+                    <label>Дополнительные услуги
+                        <input name="extra_services" type="number" min="0" max="10" required>
+                    </label>
+                    <label>Часы использования в месяц
+                        <input name="monthly_usage_hours" type="number" min="0" max="300" step="0.1" required>
+                    </label>
+                    <label>Тип договора
+                        <select name="contract_type" required>
+                            <option value="Month-to-month">Ежемесячный</option>
+                            <option value="One year">1 год</option>
+                            <option value="Two year">2 года</option>
+                        </select>
+                    </label>
+                    <label>Способ оплаты
+                        <select name="payment_method" required>
+                            <option value="Credit card">Карта</option>
+                            <option value="Bank transfer">Банковский перевод</option>
+                            <option value="Electronic check">Электронный чек</option>
+                        </select>
+                    </label>
+                    <label>Сегмент клиента
+                        <select name="customer_segment" required>
+                            <option value="Consumer">Физическое лицо</option>
+                            <option value="Small business">Малый бизнес</option>
+                            <option value="Enterprise">Крупный бизнес</option>
+                        </select>
+                    </label>
+                </div>
+                <button type="submit">Оценить риск оттока</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

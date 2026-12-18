@@ -1,0 +1,121 @@
+:root {
+    color-scheme: dark;
+    font-family: Inter, Segoe UI, Arial, sans-serif;
+    background: #07111f;
+    color: #eaf2ff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top left, #143d68, transparent 36%),
+        radial-gradient(circle at bottom right, #513a8d, transparent 32%),
+        #07111f;
+}
+
+.page {
+    width: min(1100px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 56px 0;
+}
+
+.hero {
+    max-width: 760px;
+    margin-bottom: 28px;
+}
+
+.eyebrow {
+    color: #69d6ff;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin: 8px 0 12px;
+    font-size: clamp(2.2rem, 6vw, 4.5rem);
+}
+
+.card {
+    background: rgba(14, 29, 48, 0.92);
+    border: 1px solid rgba(143, 193, 255, 0.18);
+    border-radius: 24px;
+    padding: clamp(24px, 5vw, 48px);
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+label {
+    display: grid;
+    gap: 8px;
+    color: #b9cae3;
+}
+
+input,
+select {
+    width: 100%;
+    border: 1px solid #355173;
+    border-radius: 12px;
+    background: #0a1728;
+    color: #f5f9ff;
+    padding: 13px 14px;
+    font: inherit;
+}
+
+button,
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #47c9ff, #7770ff);
+    color: #07111f;
+    font: inherit;
+    font-weight: 800;
+    padding: 14px 22px;
+    margin-top: 24px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.alert {
+    padding: 14px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    background: #5a2029;
+    color: #ffdce1;
+}
+
+.result-card {
+    max-width: 760px;
+}
+
+.score {
+    font-size: clamp(4rem, 12vw, 8rem);
+    font-weight: 900;
+    color: #69d6ff;
+}
+
+.recommendation {
+    font-size: 1.15rem;
+    color: #dce9fa;
+}
+
+li {
+    margin: 10px 0;
+}
+
+@media (max-width: 680px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
