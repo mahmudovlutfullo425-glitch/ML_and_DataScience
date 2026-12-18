@@ -1,0 +1,54 @@
+Тест №1 (женщина, 1 класс)
+Pclass = 1
+Sex = 0
+Age = 28
+SibSp = 0
+Parch = 0
+Fare = 120
+Embarked_Q = 0
+Embarked_S = 1
+FamilySize = 1
+
+Тест №2 (мужчина, 3 класс)
+Pclass = 3
+Sex = 1
+Age = 35
+SibSp = 0
+Parch = 0
+Fare = 7.25
+Embarked_Q = 0
+Embarked_S = 1
+FamilySize = 1
+
+Тест №3 (женщина с семьей)
+Pclass = 2
+Sex = 0
+Age = 22
+SibSp = 1
+Parch = 1
+Fare = 30
+Embarked_Q = 0
+Embarked_S = 1
+FamilySize = 3
+
+Тест №4 (пожилой мужчина)
+Pclass = 2
+Sex = 1
+Age = 65
+SibSp = 0
+Parch = 0
+Fare = 15
+Embarked_Q = 1
+Embarked_S = 0
+FamilySize = 1
+
+Тест №5 (девушка, высокий тариф)
+Pclass = 1
+Sex = 0
+Age = 19
+SibSp = 0
+Parch = 0
+Fare = 250
+Embarked_Q = 0
+Embarked_S = 0
+FamilySize = 1

@@ -1,0 +1,69 @@
+Тест №1
+
+Age: 55
+Income: 8000
+Driving Experience: 30
+Cars Owned: 1
+Previous Claims: 0
+
+
+Тест №2
+
+Age: 35
+Income: 4500
+Driving Experience: 8
+Cars Owned: 2
+Previous Claims: 1
+
+Тест №3
+
+Age: 22
+Income: 2000
+Driving Experience: 1
+Cars Owned: 1
+Previous Claims: 4
+
+
+Тест №4
+
+Age: 18
+Income: 1000
+Driving Experience: 0
+Cars Owned: 1
+Previous Claims: 5
+
+
+Тест №5
+
+Age: 60
+Income: 9000
+Driving Experience: 35
+Cars Owned: 2
+Previous Claims: 0
+
+
+Тест №6
+
+Age: 25
+Income: 3000
+Driving Experience: 2
+Cars Owned: 1
+Previous Claims: 3
+
+
+Тест №7
+
+Age: 40
+Income: 6000
+Driving Experience: 15
+Cars Owned: 2
+Previous Claims: 0
+
+
+Тест №8
+
+Age: 21
+Income: 1500
+Driving Experience: 1
+Cars Owned: 3
+Previous Claims: 5

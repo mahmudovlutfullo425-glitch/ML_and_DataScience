@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Predictor</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Прогноз зависимости от соцсетей</h1>
+
+    <form action="/predict" method="post">
+
+        <label>Время в соцсетях (минут в день)</label>
+        <input type="number" name="daily_screen_time_minutes" required>
+
+        <label>Сессий в неделю</label>
+        <input type="number" name="weekly_sessions" required>
+
+        <label>Средняя длительность сессии</label>
+        <input type="number" name="avg_session_duration_minutes" required>
+
+        <label>Постов в неделю</label>
+        <input type="number" name="posts_per_week" required>
+
+        <label>Лайков в день</label>
+        <input type="number" name="likes_per_day" required>
+
+        <label>Комментариев в день</label>
+        <input type="number" name="comments_per_day" required>
+
+        <label>Подписчиков</label>
+        <input type="number" name="followers_count" required>
+
+        <label>Подписок</label>
+        <input type="number" name="following_count" required>
+
+        <label>Уведомлений в день</label>
+        <input type="number" name="daily_notifications" required>
+
+        <button type="submit">Предсказать</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

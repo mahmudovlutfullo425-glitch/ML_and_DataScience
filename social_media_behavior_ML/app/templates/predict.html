@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Результат</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Результат модели</h1>
+
+    <h2>{{ pred_text }}</h2>
+
+    <p>
+        Уровень зависимости:
+        <strong>{{ prediction }}</strong>
+    </p>
+
+    <a href="/">
+        <button>Назад</button>
+    </a>
+
+</div>
+
+</body>
+</html>

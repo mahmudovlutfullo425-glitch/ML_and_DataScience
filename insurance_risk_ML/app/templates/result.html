@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+<div class="glass-card">
+
+<h1>Prediction Result</h1>
+
+<div class="circle">
+
+{{ risk }}%
+
+</div>
+
+{% if risk > 70 %}
+
+<div class="risk high">
+
+HIGH RISK
+
+</div>
+
+{% elif risk > 40 %}
+
+<div class="risk medium">
+
+MEDIUM RISK
+
+</div>
+
+{% else %}
+
+<div class="risk low">
+
+LOW RISK
+
+</div>
+
+{% endif %}
+
+<a href="/">
+
+<button>
+
+New Prediction
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

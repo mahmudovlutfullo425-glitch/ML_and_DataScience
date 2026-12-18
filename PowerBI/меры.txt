@@ -1,0 +1,58 @@
+# Меры transactions:
+
+# Базовые:
+# 1. Общее количество транзакций
+# Total Transactions = COUNTROWS(Transactions)
+
+# 2. Сумма всех транзакций
+# Total Amount = SUM(Transactions[Amount (INR)])
+
+# 3. Средняя сумма транзакции
+# Average Transaction Amount = AVERAGE(Transactions[Amount (INR)])
+
+# 4. Максимальная сумма транзакции
+# Max Transaction Amount = MAX(Transactions[Amount (INR)])
+
+# 5. Минимальная сумма транзакции
+# Min Transaction Amount = MIN(Transactions[Amount (INR)])
+
+# Анализ по статусам:
+
+# 6. Успешные транзакции
+# Count Success Transaction = CALCULATE(
+#     COUNTROWS(Transactions), Transactions[Status]="SUCCESS"
+# )
+
+# 7. Неуспешные транзакции
+# Count Failed Transaction = CALCULATE(
+#     COUNTROWS(Transactions), Transactions[Status] = "FAILED"
+# )
+
+# 8. Сумма успешных транзакций
+# Total Success Amount = CALCULATE(
+#     SUM(Transactions[Amount (INR)]), Transactions[Status]="SUCCESS"
+# )
+
+# 9. Сумма неуспешных транзакций
+# Total Failed Amount = CALCULATE(
+#     SUM(Transactions[Amount (INR)]), Transactions[Status]="FAILED"
+# )
+
+# 10. Процент успешных транзакций
+# Rate = DIVIDE(
+#     [Total Success Amount], [Total Transactions], 0
+# )
+
+# 11. Процент неуспешных транзакций
+# Failed Rate = DIVIDE(
+#     [Total Failed Amount], [Total Transactions], 0
+# )
+
+# Calendar = ADDCOLUMNS(
+#     CALENDAR(MIN(Transactions[Timestamp]), MAX(Transactions[Timestamp])),
+#     "Year", YEAR([Date]),
+#     "Month", FORMAT([Date], "MMMM"),
+#     "Month Number", MONTH([Date]),
+#     "Quarter", "Q" & FORMAT([Date], "Q"),
+#     "Day", FORMAT([Date], "dddd")
+# )

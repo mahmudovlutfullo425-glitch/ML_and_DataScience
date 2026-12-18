@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Insurance AI</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+<div class="glass-card">
+
+<div class="logo">
+🤖 Insurance AI
+</div>
+
+<h1>
+Insurance Risk Prediction
+</h1>
+
+<p>
+Machine Learning Based Insurance Assessment
+</p>
+
+<form action="/predict" method="POST">
+
+<input
+type="number"
+name="age"
+placeholder="Age"
+required>
+
+<input
+type="number"
+name="income"
+placeholder="Income"
+required>
+
+<input
+type="number"
+name="experience"
+placeholder="Driving Experience"
+required>
+
+<input
+type="number"
+name="cars"
+placeholder="Cars Owned"
+required>
+
+<input
+type="number"
+name="claims"
+placeholder="Previous Claims"
+required>
+
+<button>
+
+Analyze Risk
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
