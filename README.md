@@ -11,6 +11,7 @@
 - [insurance_risk_ML](insurance_risk_ML/) — оценка риска страхового случая по данным водителя. Включает генерацию данных, preprocessing, обучение и оценку модели.
 - [classification_website_project](classification_website_project/) — классификация фишинговых сайтов с Gradient Boosting и Flask-интерфейсом.
 - [customer_churn_ai](customer_churn_ai/) — прогноз оттока клиентов с Flask-интерфейсом, REST API, объяснением факторов риска и Docker-запуском.
+- [AI_RAG_Project](AI_RAG_Project/) — локальный RAG-ассистент для поиска ответов по файлам портфолио. Поддерживает CLI, Flask-интерфейс, REST API и опциональный Ollama.
 
 ### Анализ данных
 
@@ -23,8 +24,8 @@
 
 ## Технологии
 
-Python, Pandas, NumPy, Scikit-learn, Flask, Matplotlib, Seaborn, Jupyter Notebook, SQLite, Power BI, Git LFS.
+Python, Pandas, NumPy, Scikit-learn, TF-IDF, Flask, Ollama, Matplotlib, Seaborn, Jupyter Notebook, SQLite, Power BI, Git LFS.
 
 ## Структура
 
-Каждый проект содержит данные, notebook'ы, результаты анализа и/или Flask-приложение. Файлы `.pkl` и `.pbix` хранятся через Git LFS.
+Проекты используют разные структуры: одни содержат notebook'ы и результаты анализа, другие — Flask-приложения или самостоятельные Python-сервисы. Файлы `.pkl` и `.pbix` хранятся через Git LFS.
